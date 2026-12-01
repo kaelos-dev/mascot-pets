@@ -81,4 +81,4 @@ src/main/java/dev/kaelos/mascotpets/
 
 ## License
 
-MIT
+[MIT](LICENSE)
