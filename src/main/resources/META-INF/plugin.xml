@@ -1,0 +1,44 @@
+<idea-plugin>
+    <id>dev.kaelos.mascotpets</id>
+    <name>Mascot Pets</name>
+    <vendor>kaelos</vendor>
+
+    <description><![CDATA[
+        Animated pixel-art mascot pets (Clawd &amp; Gemini Cat) floating transparently
+        inside IntelliJ IDEA.<br/><br/>
+        <ul>
+            <li>Transparent click-through floating overlay — zero editor space lost</li>
+            <li>Bidirectional drag &amp; drop stacking (Clawd on Gemini or Gemini on Clawd)</li>
+            <li>Autonomous walking, clickable coffee cup, pixel shades &amp; rainbow aurora cape</li>
+            <li>RU / EN spontaneous banter, two-mascot dialogues, and playful error trolling</li>
+        </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationService
+            serviceImplementation="dev.kaelos.mascotpets.settings.MascotPetsSettings"/>
+
+        <postStartupActivity
+            implementation="dev.kaelos.mascotpets.ide.MascotPetsStartupActivity"/>
+    </extensions>
+
+    <actions>
+        <action
+            id="MascotPets.ToggleOverlay"
+            class="dev.kaelos.mascotpets.actions.ToggleMascotPetsAction"
+            text="Mascot Pets Overlay"
+            description="Show or hide floating Mascot Pets"
+            icon="/icons/mascotPets.svg">
+            <add-to-group group-id="ViewMenu" anchor="last"/>
+        </action>
+        <action
+            id="MascotPets.ResetPosition"
+            class="dev.kaelos.mascotpets.actions.ResetMascotPetsPositionAction"
+            text="Reset Mascot Pets Position"
+            description="Move floating Mascot Pets back to the bottom-right corner">
+            <add-to-group group-id="ViewMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>

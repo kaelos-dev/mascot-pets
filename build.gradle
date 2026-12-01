@@ -1,0 +1,49 @@
+plugins {
+    id 'java'
+    id 'org.jetbrains.intellij.platform' version '2.5.0'
+}
+
+group = 'dev.kaelos.mascotpets'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+    intellijPlatform {
+        defaultRepositories()
+    }
+}
+
+dependencies {
+    intellijPlatform {
+        intellijIdeaCommunity('2024.3')
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+intellijPlatform {
+    pluginConfiguration {
+        id = 'dev.kaelos.mascotpets'
+        name = 'Mascot Pets'
+        version = project.version.toString()
+        description = '''
+            Animated pixel-art mascot pets (Clawd &amp; Gemini Cat) floating transparently
+            inside IntelliJ IDEA. Supports bidirectional drag-and-drop stacking, autonomous walking,
+            interactive coffee breaks, RU/EN chatter &amp; error trolling, pixel shades &amp; rainbow cape.
+        '''.stripIndent().trim()
+        ideaVersion {
+            sinceBuild = '241'
+            untilBuild = provider { null }
+        }
+    }
+    buildSearchableOptions = false
+}
