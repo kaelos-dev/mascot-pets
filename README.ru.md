@@ -1,6 +1,10 @@
-# Mascot Pets для IntelliJ IDEA
+<p align="center">
+  <img src="assets/banner.svg" alt="Mascot Pets Banner" width="100%"/>
+</p>
 
-[English](README.md) | **Русский**
+<p align="center">
+  <a href="README.md">English</a> | <b>Русский</b>
+</p>
 
 Анимированные пиксельные маскоты (**Clawd** и **котик Gemini**), которые живут прямо поверх окна IntelliJ IDEA, вдохновлённые [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism).
 

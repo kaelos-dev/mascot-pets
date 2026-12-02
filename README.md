@@ -1,6 +1,10 @@
-# Mascot Pets for IntelliJ IDEA
+<p align="center">
+  <img src="assets/banner.svg" alt="Mascot Pets Banner" width="100%"/>
+</p>
 
-**English** | [Русский](README.ru.md)
+<p align="center">
+  <b>English</b> | <a href="README.ru.md">Русский</a>
+</p>
 
 Animated pixel-art mascot pets (**Clawd** & **Gemini Cat**) floating transparently inside IntelliJ IDEA, inspired by [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism).
 
